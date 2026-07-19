@@ -1,0 +1,51 @@
+name: civic_voice_main
+description: "A mobile-first app allowing citizens to report local infrastructure issues."
+version: 1.0.0+1
+
+# Add this block right here:
+environment:
+  sdk: '^3.5.0' # Adjust this to match your current local Flutter/Dart SDK version
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3
+  geolocator: ^13.0.0
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  supabase_flutter: ^2.8.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  get_it: ^8.0.3
+  equatable: ^2.0.7
+  go_router: ^14.8.1
+  flutter_dotenv: ^5.2.1
+  intl: ^0.19.0
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
+  image: ^4.9.1
+  flutter_launcher_icons: ^0.14.4
+  rename: ^3.1.0
+  change_app_package_name: ^1.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#1a73e8"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
